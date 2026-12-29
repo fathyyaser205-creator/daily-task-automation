@@ -57,8 +57,7 @@
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Fk_vXigeEiUZf9rH3IWzY7tE4jcRLntdaa6XnB9pi2M/edit#gid=0"
-        },
+       
         "options": {}
       },
       "type": "n8n-nodes-base.googleSheets",
