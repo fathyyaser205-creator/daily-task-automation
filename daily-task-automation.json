@@ -48,11 +48,10 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "1Fk_vXigeEiUZf9rH3IWzY7tE4jcRLntdaa6XnB9pi2M",
+         "value": "YOUR_GOOGLE_SHEET_ID"
           "mode": "list",
           "cachedResultName": "tasks",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Fk_vXigeEiUZf9rH3IWzY7tE4jcRLntdaa6XnB9pi2M/edit?usp=drivesdk"
-        },
+        
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
